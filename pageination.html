@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    span{
+        height: 100px;
+        width: 50px;
+        background-color:rgb(155, 238, 244);
+        border: 3px;
+        padding: 5px;
+        color: black;
+        border-style: solid;
+        border-radius: 10px;
+
+        
+    }
+    span:hover{
+        padding: 10px 10px 10px 10px;
+        transition: all 0.5s ease;
+        color: rgb(227, 4, 171);
+
+    }
+    .disabled:hover{
+        background-color: grey;
+        cursor: not-allowed;
+
+    }
+    body{
+        background-color: rgb(104, 125, 125);
+        margin-top: 20px;
+    }
+</style>
+<body>
+    <div>
+        <span>1</span>
+        <span>2</span>
+        <span>3</span>
+        <span>4</span>
+        <span class="disabled" style="color: rgba(111, 20, 20,0.3);">5</span>
+        <span>6</span>
+        <span>&raquo;</span>
+
+    </div>
+</body>
+</html>
